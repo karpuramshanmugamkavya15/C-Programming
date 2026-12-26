@@ -22,20 +22,32 @@ int main()
     {
         printf("None of the department has then highest placement");
     }
-    else if(CSE > ECE && CSE > MECH)
+    else if(CSE == ECE && CSE > MECH)
     {
         printf("CSE\n");
         printf("ECE\n");
+    }
+    else if(ECE == MECH && ECE > MECH)
+    {
+        printf("ECE\n");
+        printf("MECH\n");
+    }
+    else if(MECH == CSE && ECE > MECH)
+    {
+        printf("CSE\n");
+        printf("MECH\n");
+    }
+    else if(CSE > ECE && CSE > MECH)
+    {
+        printf("CSE");
     }
     else if(ECE > CSE && ECE > MECH)
     {
-        printf("ECE\n");
-        printf("MECH\n");
+        printf("ECE");
     }
     else
     {
-        printf("CSE\n");
-        printf("MECH\n");
-    }
+        printf("MECH");
+    }    
     return 0;
 }
